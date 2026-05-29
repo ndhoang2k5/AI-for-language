@@ -1,0 +1,86 @@
+BAO CAO KET QUA CHAY RAG PIPELINE
+=================================
+
+1) Muc tieu
+- Chay lai he thong RAG end-to-end tren tap test.
+- Tong hop ket qua thanh mot bao cao chi tiet de doi chieu.
+
+2) Cau hinh va lenh da chay
+- Thu muc lam viec: d:\rag
+- API server: http://127.0.0.1:8000
+- Lenh server:
+  python -m uvicorn app:app --host 127.0.0.1 --port 8000
+- Lenh pipeline:
+  python rag_pipeline.py --api http://127.0.0.1:8000 --split test --evidence
+
+3) Du lieu dau vao
+- Knowledge file: preprocess/knowledge_resource.json
+- So tai lieu knowledge: 3
+- Tap test questions: data/test/questions.txt (52 cau)
+- Tap test reference: data/test/reference_answers.txt (52 cau)
+
+4) Ket qua sinh file
+- system_output.txt: 52 dong cau tra loi
+- evidence_output.txt: 52 dong bang chung retrieval (JSONL)
+- Trang thai chay: Thanh cong (khong co loi runtime)
+
+5) Chi so danh gia (tren 52 cau)
+- So mau duoc danh gia: 52
+- Exact Match (EM): 0/52 = 0.0000
+- Average token F1: 0.0126
+- Median token F1: 0.0078
+- So hit retrieval trung binh/cau: 4.50
+- So cau khong co hit: 1
+- Diem top-1 retrieval trung binh: 0.4467
+- Top score lon nhat: 0.5455
+- Top score nho nhat: 0.0000
+
+6) Nhan xet ket qua
+- Pipeline da chay dung luong xu ly va tra ket qua day du cho toan bo 52 cau.
+- Chat luong answer hien tai thap theo EM/F1 vi API server dang la phien ban toi gian:
+  + Embedding duoc tao bang hashing token (khong phai model embedding ngu nghia).
+  + Reader/generator tra ve cau trich dan tot nhat tu context (khong phai LLM sinh dap an ngan gon).
+- Do do, output thuong dai va chua toi uu dinh dang dap an ngan theo reference.
+
+7) 5 vi du dau tien (question/reference/prediction tom tat)
+- #1
+  Q: Thoi gian hoc tap toi da cho chuong trinh 4 nam?
+  Ref: 8 nam
+  Pred: Doan van dai noi ve hoc ky, khoa hoc (co nhac "8 hoc ky chinh"...)
+  Hits: 5 | Top score: 0.5395
+
+- #2
+  Q: Diem chu A+ tren he 4 la bao nhieu?
+  Ref: 4,0
+  Pred: Doan van dai ve quy doi thang diem 10 sang diem chu
+  Hits: 5 | Top score: 0.5003
+
+- #3
+  Q: Thang diem 10 tu 0,0 den 3,9 tuong ung diem chu nao?
+  Ref: F
+  Pred: Doan van dai ve uu tien tuyen sinh (khong trung tam cau hoi)
+  Hits: 5 | Top score: 0.4881
+
+- #4
+  Q: Diem D+ quy doi khoang nao tren thang 10?
+  Ref: 5,0-5,4
+  Pred: Doan van dai ve diem uu tien, co nhieu so lieu nhung khong dung dinh dang dap an
+  Hits: 5 | Top score: 0.5198
+
+- #5
+  Q: Dieu kien hinh thanh hạng tot nghiep xuat sac (GPA)?
+  Ref: 3,60
+  Pred: Doan van co cau "xuat sac ... tu 3.60 den 4.00" (co thong tin dung nhung cau tra loi qua dai)
+  Hits: 5 | Top score: 0.5221
+
+8) Ket luan
+- Ve mat he thong: Da khoi dong API, da chay pipeline thanh cong, da sinh day du output va evidence.
+- Ve mat chat luong: Ket qua hien tai phu hop muc dich smoke test/kiem thu luong.
+- Neu can diem cao theo bo reference, can thay API toi gian bang server dung embedding model + reader model that su.
+
+9) De xuat buoc tiep theo
+- Giu nguyen rag_pipeline.py nhu hien tai, chi thay backend API:
+  1) Embedding model that su (VD: sentence-transformers, bge, e5...).
+  2) Reader model that su (LLM tra loi ngan gon theo context).
+  3) Co che rut gon/normalization output de khop format reference.
+

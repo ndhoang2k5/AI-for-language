@@ -1,0 +1,52 @@
+Thời gian học tập tối đa cho phép đối với chương trình đào tạo chuẩn thiết kế 4 năm là bao lâu?
+Trên thang điểm hệ 4 của ĐHQGHN, điểm chữ A+ tương ứng với mức điểm số học phần là bao nhiêu?
+Trên thang điểm 10, khoảng điểm từ 0,0 đến 3,9 tương ứng với điểm chữ nào theo hệ thống đánh giá?
+Mức điểm D+ được quy đổi tương đương với khoảng nào trên hệ thang điểm 10?
+Để đạt hạng tốt nghiệp xuất sắc, điểm trung bình chung tích lũy của sinh viên phải nằm trong khoảng từ bao nhiêu trở lên?
+Sinh viên đạt hạng tốt nghiệp loại giỏi sẽ bị hạ xuống một mức nếu tổng số tín chỉ học lại vượt quá bao nhiêu phần trăm?
+Một tín chỉ lý thuyết tương đương với bao nhiêu giờ học trên lớp?
+Một tín chỉ thực hành, thí nghiệm được quy định kéo dài trong khoảng bao nhiêu giờ?
+Một tín chỉ bài tập lớn hoặc đồ án môn học yêu cầu thời gian sinh viên chuẩn bị cá nhân là bao nhiêu giờ?
+Kể từ đầu học kỳ chính, sinh viên có thời hạn tối đa bao nhiêu tuần để xin rút bớt học phần đã đăng ký?
+Chứng chỉ ngoại ngữ tiếng Anh VSTEP B1 tương đương với bậc mấy trong Khung năng lực ngoại ngữ 6 bậc?
+Điểm đánh giá một học phần bao gồm điểm đánh giá thành phần và loại điểm nào khác?
+Trọng số của bài thi kết thúc học phần chiếm tối thiểu bao nhiêu phần trăm trong tổng điểm học phần?
+Sinh viên xin nghỉ học đi làm nghĩa vụ quân sự được bảo lưu kết quả học tập tối đa bằng khoảng thời gian nào?
+Sinh viên sẽ bị cấm thi nếu vắng mặt không phép quá bao nhiêu phần trăm tổng số giờ lên lớp của học phần?
+Để được phép bảo vệ khóa luận tốt nghiệp, sinh viên không được đang trong thời gian bị kỷ luật từ mức nào trở lên?
+Điểm học phần của các môn thuộc nhóm Giáo dục quốc phòng an ninh có được tính vào điểm trung bình chung tích lũy không?
+Điểm học phần Ngoại ngữ thuộc khối kiến thức chung có được cộng vào điểm trung bình chung học kỳ không?
+Văn bằng tốt nghiệp thứ hai (chương trình kép) của sinh viên có bị ghi dòng chữ "Bằng thứ hai" trên phôi bằng không?
+Điểm chữ B được quy đổi sang mức điểm nào trên thang hệ 10?
+Ngành Hệ thống thông tin của Trường Đại học Công nghệ có mã xét tuyển là gì?
+Mã ngành xét tuyển của ngành Vật lý kỹ thuật tại UET là gì?
+Mã xét tuyển của ngành Cơ kỹ thuật thuộc UET là gì?
+Chương trình đào tạo Trí tuệ nhân tạo (AI) của UET có mã đăng ký là gì?
+Chương trình Kỹ sư Nông nghiệp thông minh của Trường Đại học Công nghệ được thiết kế học trong mấy năm?
+Sinh viên theo học ngành Công nghệ Hàng không vũ trụ (CN7) khi ra trường được nhận bằng Cử nhân hay Kỹ sư?
+Trong Đề án 2024, chỉ tiêu xét tuyển cho ngành Trí tuệ nhân tạo (CN12) dự kiến là bao nhiêu sinh viên?
+Dự kiến chỉ tiêu tuyển sinh cho ngành Kỹ thuật máy tính (CN2) trong năm 2024 là bao nhiêu?
+Địa chỉ trang thông tin điện tử phục vụ công tác tuyển sinh của Trường Đại học Công nghệ (UET) là gì?
+Ngành Mạng máy tính và truyền thông dữ liệu của UET sử dụng mã đăng ký xét tuyển nào?
+Ngành nào của Trường Đại học Công nghệ có tổng chỉ tiêu tuyển sinh lớn nhất trong năm 2024?
+Giảng viên thỉnh giảng có được tính vào danh sách nhân sự cơ hữu để xác định chỉ tiêu tuyển sinh đại học không?
+Thời gian tối đa để sinh viên hoàn thành khóa học không vượt quá bao nhiêu lần thời gian học chuẩn?
+Khối lượng tín chỉ tối đa được công nhận, chuyển đổi không vượt quá bao nhiêu phần trăm chương trình đào tạo?
+Điểm học phần được làm tròn đến bao nhiêu chữ số thập phân?
+Mức điểm chữ C tương ứng với khoảng điểm nào trên thang 10?
+Mức điểm chữ D tương ứng với khoảng điểm nào trên thang 10?
+Điểm chữ C+ được quy đổi sang điểm hệ 4 là bao nhiêu?
+Điểm chữ D+ được quy đổi sang điểm hệ 4 là bao nhiêu?
+Điểm chữ F được quy đổi sang điểm hệ 4 là bao nhiêu?
+Sinh viên có điểm trung bình học kỳ dưới 2,00 được đăng ký tối đa bao nhiêu tín chỉ?
+Việc rút bớt học phần trong học kỳ phụ được chấp nhận trong bao nhiêu tuần kể từ đầu học kỳ?
+Khối lượng công nhận tín chỉ trong trao đổi sinh viên tối đa bao nhiêu phần trăm chương trình đào tạo?
+Điểm luận văn đạt yêu cầu tối thiểu phải quy đổi sang mức điểm chữ nào?
+Điểm nội dung luận văn tối đa là bao nhiêu điểm?
+Điểm thành tích nghiên cứu trong luận văn tối đa là bao nhiêu điểm?
+Sinh viên đạt hạng tốt nghiệp giỏi có điểm trung bình tích lũy trong khoảng nào?
+Sinh viên đạt hạng tốt nghiệp khá có điểm trung bình tích lũy trong khoảng nào?
+Điểm P áp dụng cho mức điểm từ bao nhiêu trở lên?
+Điểm học phần giáo dục thể chất có được tính vào điểm trung bình chung tích lũy không?
+Mỗi học phần thông thường có khối lượng từ bao nhiêu đến bao nhiêu tín chỉ?
+Điểm trung bình chung được làm tròn đến bao nhiêu chữ số thập phân?
